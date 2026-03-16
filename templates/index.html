@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Steganography CNS Project</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Image Steganography With Text To Speech</h2>
+
+<input type="file" id="image" required><br><br>
+
+<input type="text" id="text" placeholder="Enter secret character"><br><br>
+
+<button onclick="encode()">Perform Steganography</button>
+<button onclick="decode()">Display Hidden Character</button>
+
+<p id="result"></p>
+
+<audio id="player" controls></audio>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
